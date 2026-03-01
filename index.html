@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekwa Labs Research | AI Disruption Forecasts for Healthcare Industries</title>
+    <meta name="description" content="Explore 42 AI disruption intelligence memos spanning 6 healthcare industries analyzed across 7 audience types. Fictional scenario planning from June 2030.">
+    <meta name="keywords" content="AI disruption, healthcare, 2030 forecast, artificial intelligence impact, clinical practice, dental, aesthetics, veterinary medicine, ophthalmology, plastic surgery, med spas, future predictions, scenario planning">
+    <meta property="og:title" content="Ekwa Labs Research">
+    <meta property="og:description" content="Explore 42 AI disruption intelligence memos spanning 6 healthcare industries analyzed across 7 audience types. Fictional scenario planning from June 2030.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ekwalabsresearch.narenlife.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ekwa Labs Research">
+    <meta name="twitter:description" content="Explore 42 AI disruption intelligence memos spanning 6 healthcare industries analyzed across 7 audience types. Fictional scenario planning from June 2030.">
+    <link rel="canonical" href="https://ekwalabsresearch.narenlife.com/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+:root {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #111118;
+    --bg-card: #16161f;
+    --bg-card-hover: #1c1c28;
+    --border: #2a2a3a;
+    --text-primary: #e4e4ef;
+    --text-secondary: #9494a8;
+    --text-muted: #6b6b80;
+    --accent-blue: #3b82f6;
+    --accent-purple: #8b5cf6;
+    --accent-amber: #f59e0b;
+    --accent-green: #10b981;
+    --accent-red: #ef4444;
+    --accent-cyan: #06b6d4;
+    --gradient-1: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    --gradient-2: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+    --radius: 12px;
+    --radius-sm: 8px;
+    --shadow: 0 4px 24px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 48px rgba(0,0,0,0.6);
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max-width: 1400px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-sans);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+
+/* ─── HEADER & NAV ────────────────────────── */
+.site-header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,10,15,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+}
+
+.header-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+}
+
+.site-logo {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none; color: var(--text-primary);
+}
+
+.logo-mark {
+    width: 36px; height: 36px;
+    background: var(--gradient-1);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 18px; color: white;
+}
+
+.logo-text {
+    font-weight: 700; font-size: 1.1rem;
+    letter-spacing: -0.5px;
+}
+
+.logo-text span { color: var(--accent-green); }
+
+.nav-links {
+    display: flex; gap: 8px; list-style: none;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--text-primary);
+    background: var(--bg-card);
+}
+
+.nav-toggle {
+    display: none;
+    background: none; border: none;
+    color: var(--text-primary);
+    font-size: 1.5rem; cursor: pointer;
+}
+
+/* ─── HERO ────────────────────────────────── */
+.hero {
+    padding: 5rem 2rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(16,185,129,0.08) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #e4e4ef 0%, #9494a8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h1 em {
+    font-style: normal;
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero .tagline {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+}
+
+.hero-stats {
+    display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.hero-stat {
+    text-align: center;
+}
+
+.hero-stat .num {
+    font-size: 2rem; font-weight: 800;
+    font-family: var(--font-mono);
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-stat .label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ─── SEARCH & FILTERS ───────────────────── */
+.controls {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 2rem 2rem;
+}
+
+.search-box {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 20px 14px 48px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-family: var(--font-sans);
+    outline: none;
+    transition: all 0.2s;
+}
+
+.search-box input:focus {
+    border-color: var(--accent-green);
+    box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
+}
+
+.search-box input::placeholder { color: var(--text-muted); }
+
+.search-box .search-icon {
+    position: absolute; left: 18px; top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.search-count {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    font-family: var(--font-mono);
+}
+
+.filter-row {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: var(--font-sans);
+}
+
+.filter-btn:hover {
+    border-color: var(--accent-green);
+    color: var(--text-primary);
+}
+
+.filter-btn.active {
+    background: var(--accent-green);
+    border-color: var(--accent-green);
+    color: white;
+}
+
+.filter-btn .emoji { margin-right: 4px; }
+
+/* ─── CATEGORY SECTIONS ──────────────────── */
+.dashboard {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 2rem 4rem;
+}
+
+.category-section {
+    margin-bottom: 3rem;
+}
+
+.category-header {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 1.5rem;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.category-header h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.category-header .count {
+    background: var(--bg-card);
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+/* ─── ENTITY GRID ─────────────────────────── */
+.entity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.entity-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.entity-card:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--accent-green);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.entity-card .entity-top {
+    display: flex; align-items: start; justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.entity-card h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+.entity-card .article-count {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    background: var(--bg-primary);
+    padding: 2px 8px;
+    border-radius: 50px;
+    font-family: var(--font-mono);
+    white-space: nowrap;
+}
+
+.entity-card .entity-audiences {
+    display: flex; flex-wrap: wrap; gap: 6px;
+}
+
+.entity-card .entity-articles {
+    display: flex; flex-wrap: wrap; gap: 6px;
+}
+
+.article-link {
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    border-radius: 50px;
+    background: rgba(16,185,129,0.1);
+    color: var(--accent-green);
+    border: 1px solid rgba(16,185,129,0.2);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.article-link:hover {
+    background: var(--accent-green);
+    color: white;
+    border-color: var(--accent-green);
+}
+
+.audience-tag {
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    border-radius: 50px;
+    background: rgba(16,185,129,0.1);
+    color: var(--accent-green);
+    border: 1px solid rgba(16,185,129,0.2);
+}
+
+/* ─── ARTICLE CARDS ───────────────────────── */
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+}
+
+.article-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.25s ease;
+}
+
+.article-card:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--accent-green);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.article-card .card-meta {
+    display: flex; align-items: center; gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.card-badge {
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-industries-personal { background: rgba(16,185,129,0.12); color: #34d399; }
+
+.card-audience {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+.article-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.article-card .card-excerpt {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.card-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.card-footer .read-time {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+.card-footer .read-link {
+    font-size: 0.8rem;
+    color: var(--accent-green);
+    font-weight: 600;
+}
+
+/* ─── ARTICLE PAGE ────────────────────────── */
+.article-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.article-breadcrumb {
+    display: flex; align-items: center; gap: 8px;
+    margin-bottom: 2rem;
+    font-size: 0.85rem;
+}
+
+.article-breadcrumb a {
+    color: var(--accent-green);
+    text-decoration: none;
+}
+
+.article-breadcrumb a:hover { text-decoration: underline; }
+
+.article-breadcrumb .sep { color: var(--text-muted); }
+
+.article-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 3rem;
+}
+
+.article-content h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.25;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+.article-content h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.article-content h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 1.8rem 0 0.8rem;
+    color: var(--text-primary);
+}
+
+.article-content p {
+    margin-bottom: 1.2rem;
+    color: var(--text-secondary);
+}
+
+.article-content strong { color: var(--text-primary); }
+
+.article-content ul, .article-content ol {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.article-content li { margin-bottom: 0.5rem; }
+
+.article-content hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2rem 0;
+}
+
+.article-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+.article-content th, .article-content td {
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+.article-content th {
+    background: var(--bg-primary);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.article-content td { color: var(--text-secondary); }
+
+.article-content blockquote {
+    border-left: 3px solid var(--accent-green);
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    background: rgba(16,185,129,0.05);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    margin: 1rem 0;
+}
+
+.article-meta-bar {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.meta-chip {
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.article-nav {
+    display: flex; gap: 16px; margin-top: 2rem;
+}
+
+.article-nav a {
+    flex: 1;
+    padding: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.article-nav a:hover {
+    border-color: var(--accent-green);
+    color: var(--text-primary);
+}
+
+/* ─── ENTITY PAGE ─────────────────────────── */
+.entity-page {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.entity-hero {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.entity-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: -1px;
+}
+
+.entity-hero p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ─── FOOTER ──────────────────────────────── */
+.site-footer {
+    background: rgba(0,0,0,0.3);
+    border-top: 1px solid var(--border);
+    padding: 3rem 2rem;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.site-footer p { margin-bottom: 1rem; }
+
+.disclaimer {
+    max-width: 700px;
+    margin: 1rem auto 0;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.back-to-top {
+    position: fixed; bottom: 24px; right: 24px;
+    width: 40px; height: 40px;
+    background: var(--accent-green);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: none;
+    align-items: center; justify-content: center;
+    z-index: 99;
+    transition: all 0.2s;
+    opacity: 0;
+}
+
+.back-to-top.visible {
+    display: flex;
+    opacity: 1;
+}
+
+.back-to-top:hover {
+    background: #0d9e6f;
+    transform: translateY(-2px);
+}
+
+.pagination {
+    display: flex; gap: 8px; justify-content: center;
+    margin-top: 3rem; flex-wrap: wrap;
+}
+
+.page-btn {
+    padding: 8px 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.page-btn:hover {
+    border-color: var(--accent-green);
+    color: var(--text-primary);
+}
+
+.page-btn.active {
+    background: var(--accent-green);
+    color: white;
+    border-color: var(--accent-green);
+}
+
+/* ─── RESPONSIVE ──────────────────────────── */
+@media (max-width: 768px) {
+    .header-inner { padding: 0 1rem; }
+    .nav-links { gap: 4px; }
+    .nav-links a { padding: 6px 12px; font-size: 0.75rem; }
+    .nav-toggle { display: block; }
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--bg-card); border-bottom: 1px solid var(--border); z-index: 99; }
+    .nav-links.open { display: flex; }
+    .hero { padding: 3rem 1rem 2rem; }
+    .hero h1 { font-size: 1.8rem; }
+    .entity-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+    .article-grid { grid-template-columns: 1fr; }
+    .article-content { padding: 1.5rem; }
+    .dashboard { padding: 0 1rem 2rem; }
+}
+</style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Ekwa Labs Research",
+        "url": "https://ekwalabsresearch.narenlife.com",
+        "description": "Explore 42 AI disruption intelligence memos spanning 6 healthcare industries analyzed across 7 audience types. Fictional scenario planning from June 2030.",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://ekwalabsresearch.narenlife.com/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+    <div class="header-inner">
+        <a href="/" class="site-logo">
+            <div class="logo-mark">EL</div>
+            <div class="logo-text">Ekwa Labs <span>Research</span></div>
+        </a>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/" class="active">Dashboard</a></li>
+                <li><a href="/browse/industries.html" class="">Browse Industries</a></li>
+                <li><a href="/about.html" class="">About</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">&#9776;</button>
+    </div>
+</header>
+
+    <section class="hero">
+        <h1>Ekwa Labs <em>Research</em></h1>
+        <p class="tagline">AI Disruption Forecasts for Healthcare & Service Industries — 2029-2030</p>
+        <div class="hero-stats">
+            <div class="hero-stat"><div class="num">42</div><div class="label">Articles</div></div>
+            <div class="hero-stat"><div class="num">6</div><div class="label">Industries</div></div>
+            <div class="hero-stat"><div class="num">7</div><div class="label">Audiences</div></div>
+        </div>
+    </section>
+
+    <section class="controls">
+        <div class="search-box">
+            <span class="search-icon">&#128269;</span>
+            <input type="text" id="searchInput" placeholder="Search articles, industries, audiences...">
+        </div>
+        <div id="searchCount" class="search-count"></div>
+        <div class="filter-row" id="audienceFilters" style="margin-top:4px;"></div>
+    </section>
+
+    <section class="dashboard" id="dashboard">
+        <div class="article-grid" id="articleGrid"></div>
+        <div class="pagination" id="pagination"></div>
+    </section>
+
+    <footer class="site-footer">
+    <p>Ekwa Labs Research &mdash; Healthcare AI Disruption Intelligence</p>
+    <p class="disclaimer">
+        These are fictional scenario-planning documents written as if from June 2030,
+        designed to help leaders think about AI disruption. They are not predictions, financial advice,
+        or statements of fact. All data points are illustrative projections for thought-experiment purposes only.
+    </p>
+</footer>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+<script>
+window.addEventListener('scroll', () => {
+    document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+
+    <script>
+    const ALL_ARTICLES = [{"id": "industries-personal-aesthetics-aesthetics-clinicians-practitioners", "title": "MEMO FROM THE FUTURE: The Identity Crisis", "excerpt": "In the bear case, aesthetic clinicians face deskilling as AI-guided injection systems commoditize routine procedures, creating identity crises and career anxiety. In the bull case, clinicians who...", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 15, "url": "/articles/industries-personal-aesthetics-aesthetics-clinicians-practitioners.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-group-practice-owners", "title": "MEMO FROM THE FUTURE: The Consolidation Unstoppable", "excerpt": "Bear case: group practices relying on commodity injectables face margin compression as AI commoditizes pricing and reduces skill requirements, forcing consolidation into larger chains. Bull case:...", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 16, "url": "/articles/industries-personal-aesthetics-aesthetics-group-practice-owners.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-innovative-founders", "title": "MEMO FROM THE FUTURE: The Opportunity Map", "excerpt": "Audience: Founders, entrepreneurs, and early-stage investors looking to build companies in the aesthetic medicine AI market. This includes those considering entry into the space and those evaluating...", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 41, "url": "/articles/industries-personal-aesthetics-aesthetics-innovative-founders.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-product-companies", "title": "MEMO FROM THE FUTURE: The Manufacturer's Dilemma", "excerpt": "Bear case: aesthetic device and filler manufacturers face margin pressure as generic alternatives proliferate and AI-guided systems favor commoditized injectables. Bull case: companies that invested...", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 14, "url": "/articles/industries-personal-aesthetics-aesthetics-product-companies.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-service-companies", "title": "MEMO FROM THE FUTURE: The Service Sector Decimation", "excerpt": "Bear case: service providers struggle as practices internalize AI-driven scheduling, marketing, and outcome tracking. Bull case: service companies that pivoted to AI integration consulting, outcome...", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 14, "url": "/articles/industries-personal-aesthetics-aesthetics-service-companies.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-software-companies", "title": "MEMO FROM THE FUTURE: The Software Reckoning", "excerpt": "Bear case: aesthetic software companies fragment as point solutions are absorbed into EHR platforms and AI-guided device manufacturers bundle analysis tools free with hardware. Bull case: companies...", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 14, "url": "/articles/industries-personal-aesthetics-aesthetics-software-companies.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-aesthetics-aesthetics-solo-single-practice-owners", "title": "MEMO FROM THE FUTURE: The Squeeze", "excerpt": "Bear case: independent aesthetic practitioners lose autonomy as patients convert through AI-driven marketing without consultations, and the barrier to entry collapses with AI-guided execution. Bull...", "audience": "General", "category": "Industries-Personal", "entity": "Aesthetics", "region": "", "read_time": 15, "url": "/articles/industries-personal-aesthetics-aesthetics-solo-single-practice-owners.html", "subcategory": "Aesthetics"}, {"id": "industries-personal-dental-dental-dentists-clinicians", "title": "The Consequences of Abundant Intelligence: What It Means to Be a Dentist in 2030", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 15, "url": "/articles/industries-personal-dental-dental-dentists-clinicians.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-group-practice-owners", "title": "The Consequences of Abundant Intelligence: How AI Rewired Dental Group Economics", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 14, "url": "/articles/industries-personal-dental-dental-group-practice-owners.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-innovative-founders", "title": "The Consequences of Abundant Intelligence: Dental AI's Biggest Opportunities for 2030+", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 15, "url": "/articles/industries-personal-dental-dental-innovative-founders.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-product-companies", "title": "The Consequences of Abundant Intelligence: How AI Disrupted Dental Product Distribution and Design", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 15, "url": "/articles/industries-personal-dental-dental-product-companies.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-service-companies", "title": "The Consequences of Abundant Intelligence: The Reconstruction of Dental Business Services", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 12, "url": "/articles/industries-personal-dental-dental-service-companies.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-software-companies", "title": "The Consequences of Abundant Intelligence: The Extinction Event for Legacy Dental Software", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 13, "url": "/articles/industries-personal-dental-dental-software-companies.html", "subcategory": "Dental"}, {"id": "industries-personal-dental-dental-solo-single-practice-owners", "title": "The Consequences of Abundant Intelligence: The Slow Dissolution of Solo Dental Practice", "excerpt": "A Memo from June 2030 | ~~February 28, 2026~~", "audience": "General", "category": "Industries-Personal", "entity": "Dental", "region": "", "read_time": 15, "url": "/articles/industries-personal-dental-dental-solo-single-practice-owners.html", "subcategory": "Dental"}, {"id": "industries-personal-med-spas-medspas-clinicians-practitioners", "title": "MEMO FROM JUNE 2030: MED SPA CLINICIANS & PRACTITIONERS", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 15, "url": "/articles/industries-personal-med-spas-medspas-clinicians-practitioners.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-group-practice-owners", "title": "MEMO FROM JUNE 2030: MED SPA GROUP OPERATORS & CHAIN OWNERS", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 16, "url": "/articles/industries-personal-med-spas-medspas-group-practice-owners.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-innovative-founders", "title": "MEMO FROM JUNE 2030: MED SPA ENTREPRENEURS AND FOUNDERS", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 14, "url": "/articles/industries-personal-med-spas-medspas-innovative-founders.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-product-companies", "title": "MEMO FROM JUNE 2030: MED SPA PRODUCT COMPANIES", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 12, "url": "/articles/industries-personal-med-spas-medspas-product-companies.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-service-companies", "title": "MEMO FROM JUNE 2030: MED SPA SERVICE COMPANIES", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 12, "url": "/articles/industries-personal-med-spas-medspas-service-companies.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-software-companies", "title": "MEMO FROM JUNE 2030: MED SPA SOFTWARE COMPANIES", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 13, "url": "/articles/industries-personal-med-spas-medspas-software-companies.html", "subcategory": "Med Spas"}, {"id": "industries-personal-med-spas-medspas-solo-single-practice-owners", "title": "MEMO FROM JUNE 2030: INDEPENDENT MED SPA OWNERS", "excerpt": "CONFIDENTIAL The 2030 Report MACRO INTELLIGENCE MEMO", "audience": "General", "category": "Industries-Personal", "entity": "Med Spas", "region": "", "read_time": 15, "url": "/articles/industries-personal-med-spas-medspas-solo-single-practice-owners.html", "subcategory": "Med Spas"}, {"id": "industries-personal-ophthalmology-ophthalmology-clinicians", "title": "MEMO FROM THE FUTURE: OPHTHALMOLOGY CLINICIANS", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 12, "url": "/articles/industries-personal-ophthalmology-ophthalmology-clinicians.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-group-practice-owners", "title": "MEMO FROM THE FUTURE: OPHTHALMOLOGY GROUP PRACTICE OWNERS", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 10, "url": "/articles/industries-personal-ophthalmology-ophthalmology-group-practice-owners.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-innovative-founders", "title": "MEMO FROM THE FUTURE: OPHTHALMOLOGY INNOVATIVE FOUNDERS", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 11, "url": "/articles/industries-personal-ophthalmology-ophthalmology-innovative-founders.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-product-companies", "title": "MEMO FROM THE FUTURE: OPHTHALMOLOGY PRODUCT COMPANIES", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 10, "url": "/articles/industries-personal-ophthalmology-ophthalmology-product-companies.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-service-companies", "title": "ENTITY: OPHTHALMOLOGY SERVICE COMPANIES INDUSTRY", "excerpt": "Re: The Outsourcing Crisis - Ophthalmology Service Company Disruption by AI-Driven Consolidation", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 14, "url": "/articles/industries-personal-ophthalmology-ophthalmology-service-companies.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-software-companies", "title": "MEMO FROM THE FUTURE: OPHTHALMOLOGY SOFTWARE COMPANIES", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 9, "url": "/articles/industries-personal-ophthalmology-ophthalmology-software-companies.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-ophthalmology-ophthalmology-solo-single-practice-owners", "title": "MEMO FROM THE FUTURE: SOLO & SINGLE-PRACTICE OPHTHALMOLOGY OWNERS", "excerpt": "CONFIDENTIAL | The 2030 Report GLOBAL INTELLIGENCE CRISIS SERIES", "audience": "General", "category": "Industries-Personal", "entity": "Ophthalmology", "region": "", "read_time": 12, "url": "/articles/industries-personal-ophthalmology-ophthalmology-solo-single-practice-owners.html", "subcategory": "Ophthalmology"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-clinicians-surgeons", "title": "MEMO FROM THE FUTURE: CLINICIANS & BOARD-CERTIFIED PLASTIC SURGEONS", "excerpt": "TO: Plastic Surgery Residents, Fellows, Attending Surgeons, Surgical Educators", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 16, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-clinicians-surgeons.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-group-practice-owners", "title": "MEMO FROM THE FUTURE: GROUP PRACTICE OWNERS & PE-BACKED PLATFORMS", "excerpt": "TO: Multi-Surgeon Practice Owners, Private Equity-Backed Surgery Platforms, Surgical Center Operators", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 13, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-group-practice-owners.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-innovative-founders", "title": "MEMO FROM THE FUTURE: INNOVATIVE FOUNDERS & ENTREPRENEURS", "excerpt": "TO: Entrepreneurs, Venture Capital-Backed Founders, Healthcare Innovators Building in Plastic Surgery", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 18, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-innovative-founders.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-product-companies", "title": "MEMO FROM THE FUTURE: IMPLANT MANUFACTURERS & SURGICAL DEVICE COMPANIES", "excerpt": "TO: Implant Manufacturers (Allergan, Mentor, Sientra, Stryker, Integra), Device Companies, Wound Care Providers", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 14, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-product-companies.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-service-companies", "title": "MEMO FROM THE FUTURE: SERVICE COMPANIES & ECOSYSTEM PROVIDERS", "excerpt": "TO: Medical Tourism Facilitators, Patient Financing Companies, Marketing/Digital Agencies, Surgical Photography Services, Medical Billing & Credentialing Firms, Malpractice Insurance Providers", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 13, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-service-companies.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-software-companies", "title": "MEMO FROM THE FUTURE: SOFTWARE COMPANIES & DIGITAL INFRASTRUCTURE", "excerpt": "TO: Surgical Planning Platform Companies, Electronic Health Record (EHR) Providers, Before/After Photography Platforms, Patient CRM Systems, Virtual Consultation Software", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 14, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-software-companies.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-plastic-surgery-plasticsurgery-solo-single-practice-owners", "title": "MEMO FROM THE FUTURE: SOLO & SINGLE-PRACTICE PLASTIC SURGEONS", "excerpt": "TO: Independent Plastic Surgeons, Solo Practice Owners, Small 2-3 Surgeon Partnerships", "audience": "General", "category": "Industries-Personal", "entity": "Plastic Surgery", "region": "", "read_time": 16, "url": "/articles/industries-personal-plastic-surgery-plasticsurgery-solo-single-practice-owners.html", "subcategory": "Plastic Surgery"}, {"id": "industries-personal-veterinary-medicine-veterinary-clinicians-vets", "title": "MEMO FROM THE FUTURE: VETERINARY CLINICIANS", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, addressing the crisis facing practicing veterinarians \u2014 associates, employees, specialists, and new graduates \u2014 in the...", "audience": "Clinicians", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 13, "url": "/articles/industries-personal-veterinary-medicine-veterinary-clinicians-vets.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-group-practice-owners", "title": "MEMO FROM THE FUTURE: VETERINARY GROUP PRACTICE OWNERS", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, looking back at the AI disruption of veterinary medicine from 2026-2030. It is a thought experiment, not a prediction,...", "audience": "Group Practice Owners", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 13, "url": "/articles/industries-personal-veterinary-medicine-veterinary-group-practice-owners.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-innovative-founders", "title": "MEMO FROM THE FUTURE: VETERINARY INNOVATIVE FOUNDERS", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, serving as a guide for entrepreneurs and founders considering starting companies in veterinary technology and AI. It...", "audience": "Innovative Founders", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 12, "url": "/articles/industries-personal-veterinary-medicine-veterinary-innovative-founders.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-product-companies", "title": "MEMO FROM THE FUTURE: VETERINARY PRODUCT COMPANIES", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, examining the disruption of product markets in veterinary medicine. It addresses product companies selling to veterinary...", "audience": "Product Companies", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 11, "url": "/articles/industries-personal-veterinary-medicine-veterinary-product-companies.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-service-companies", "title": "MEMO FROM THE FUTURE: VETERINARY SERVICE COMPANIES", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, examining the disruption of service businesses supporting veterinary practices. It addresses staffing agencies,...", "audience": "Service Companies", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 11, "url": "/articles/industries-personal-veterinary-medicine-veterinary-service-companies.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-software-companies", "title": "MEMO FROM THE FUTURE: VETERINARY SOFTWARE COMPANIES", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, examining the disruption and consolidation of veterinary software providers. It addresses legacy practice management...", "audience": "Software Companies", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 10, "url": "/articles/industries-personal-veterinary-medicine-veterinary-software-companies.html", "subcategory": "Veterinary Medicine"}, {"id": "industries-personal-veterinary-medicine-veterinary-solo-single-practice-owners", "title": "MEMO FROM THE FUTURE: VETERINARY SOLO & SINGLE-PRACTICE OWNERS", "excerpt": "Preface: This document is a speculative macro memo written from June 30, 2030, examining the plight of independent veterinary practice owners in the age of corporate consolidation and AI disruption....", "audience": "General", "category": "Industries-Personal", "entity": "Veterinary Medicine", "region": "", "read_time": 13, "url": "/articles/industries-personal-veterinary-medicine-veterinary-solo-single-practice-owners.html", "subcategory": "Veterinary Medicine"}];
+    const PER_PAGE = 30;
+    let currentAudience = 'all';
+    let currentSearch = '';
+    let currentPage = 1;
+
+    // Build audience filter buttons
+    const audiences = [...new Set(ALL_ARTICLES.map(a => a.audience))].sort();
+    const audContainer = document.getElementById('audienceFilters');
+    audContainer.innerHTML = '<button class="filter-btn active" data-audience="all" style="font-size:0.8rem;">All Audiences</button>' +
+        audiences.map(a => `<button class="filter-btn" data-audience="${a}" style="font-size:0.8rem;">${a}</button>`).join('');
+
+    function getFiltered() {
+        return ALL_ARTICLES.filter(a => {
+            if (currentAudience !== 'all' && a.audience !== currentAudience) return false;
+            if (currentSearch) {
+                const q = currentSearch.toLowerCase();
+                const searchable = (a.title + ' ' + a.entity + ' ' + a.audience + ' ' + a.category + ' ' + a.subcategory + ' ' + a.excerpt).toLowerCase();
+                return searchable.includes(q);
+            }
+            return true;
+        });
+    }
+
+    function badgeClass(cat) {
+        return 'badge-' + cat.toLowerCase().replace('-personal', '-personal');
+    }
+
+    function catLabel(cat) {
+        return cat === 'Industries-Personal' ? 'Industries' : cat;
+    }
+
+    function renderArticles() {
+        const filtered = getFiltered();
+        const total = filtered.length;
+        const totalPages = Math.ceil(total / PER_PAGE);
+        if (currentPage > totalPages) currentPage = 1;
+        const start = (currentPage - 1) * PER_PAGE;
+        const page = filtered.slice(start, start + PER_PAGE);
+
+        document.getElementById('searchCount').textContent = `Showing ${page.length} of ${total} articles`;
+
+        const grid = document.getElementById('articleGrid');
+        grid.innerHTML = page.map(a => `
+            <a href="${a.url}" class="article-card fade-in">
+                <div class="card-meta">
+                    <span class="card-badge ${badgeClass(a.category)}">${catLabel(a.category)}</span>
+                    <span class="card-audience">${a.audience}</span>
+                </div>
+                <h3>${a.title}</h3>
+                <p class="card-excerpt">${a.excerpt}</p>
+                <div class="card-footer">
+                    <span class="read-time">${a.read_time} min &middot; ${a.entity}</span>
+                    <span class="read-link">Read &rarr;</span>
+                </div>
+            </a>
+        `).join('');
+
+        // Pagination
+        const pagDiv = document.getElementById('pagination');
+        if (totalPages <= 1) { pagDiv.innerHTML = ''; return; }
+        let btns = '';
+        if (currentPage > 1) btns += `<button class="page-btn" onclick="goPage(${currentPage - 1})">&laquo; Prev</button>`;
+        const startP = Math.max(1, currentPage - 3);
+        const endP = Math.min(totalPages, currentPage + 3);
+        for (let i = startP; i <= endP; i++) {
+            btns += `<button class="page-btn ${i===currentPage?'active':''}" onclick="goPage(${i})">${i}</button>`;
+        }
+        if (currentPage < totalPages) btns += `<button class="page-btn" onclick="goPage(${currentPage + 1})">Next &raquo;</button>`;
+        pagDiv.innerHTML = btns;
+    }
+
+    function goPage(p) {
+        currentPage = p;
+        renderArticles();
+        window.scrollTo({ top: document.getElementById('dashboard').offsetTop - 80, behavior: 'smooth' });
+    }
+
+    // Audience filter buttons
+    document.querySelectorAll('[data-audience]').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('[data-audience]').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentAudience = btn.dataset.audience;
+            currentPage = 1;
+            renderArticles();
+        });
+    });
+
+    // Search
+    let searchTimeout;
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+        clearTimeout(searchTimeout);
+        searchTimeout = setTimeout(() => {
+            currentSearch = e.target.value;
+            currentPage = 1;
+            renderArticles();
+        }, 200);
+    });
+
+    // Check URL params
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('q')) {
+        currentSearch = params.get('q');
+        document.getElementById('searchInput').value = currentSearch;
+    }
+
+    renderArticles();
+    </script>
+</body>
+</html>
